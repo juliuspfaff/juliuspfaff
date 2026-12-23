@@ -14,7 +14,6 @@ The question I keep coming back to is **how often will it fire when I’m doing 
 
 | Project | What I’m testing |
 | --- | --- |
-| [JxAgent](https://github.com/juliuspfaff/JxAgent) | Can post-training improve recovery from desktop mistakes while preserving general model capabilities? |
 | [JxMinecraftAgent](https://github.com/juliuspfaff/JxMinecraftAgent) | How far can a local planner get in Minecraft survival with action checks and replay? |
 | [JxA1](https://github.com/juliuspfaff/JxA1) | Can a small controller decide when to retrieve context, call a tool or verify an answer? |
 
